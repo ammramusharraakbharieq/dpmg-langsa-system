@@ -1,0 +1,113 @@
+=== Sheet 2: Data Geuchik 2025 Analysis ===
+
+Max row: 66, Max col: 18
+
+=== Merged Cells ===
+  O2:P2
+  J2:L2
+  A2:B2
+  C2:D2
+  G2:H2
+  E2:F2
+  M2:M3
+  A1:R1
+  Q2:Q3
+  N2:N3
+  R2:R3
+  I2:I3
+
+=== Row by Row Content ===
+
+--- Row 1 ---
+  A(1): 'FORMAT PENDATAAN KEPALA DESA'
+
+--- Row 2 ---
+  A(1): 'PROVINSI'
+  C(3): 'KABUPATEN/KOTA'
+  E(5): 'KECAMATAN'
+  G(7): 'DESA'
+  I(9): 'NAMA\nLENGKAP'
+  J(10): 'KELAHIRAN'
+  M(13): 'JENIS\nKELAMIN'
+  N(14): 'PENDIDIKAN'
+  O(15): 'SK PENGANGKATAN'
+  Q(17): 'JABATAN'
+  R(18): 'NO HP'
+
+--- Row 3 ---
+  A(1): 'NO'
+  B(2): 'NAMA'
+  C(3): 'NO'
+  D(4): 'NAMA'
+  E(5): 'NO'
+  F(6): 'NAMA'
+  G(7): 'NO'
+  H(8): 'NAMA'
+  J(10): 'TGL'
+  K(11): 'BLN'
+  L(12): 'THN'
+  O(15): 'NOMOR'
+  P(16): 'TANGGAL'
+
+--- Row 4 ---
+  A(1): '1'
+  B(2): '2'
+  C(3): '3'
+  D(4): '4'
+  E(5): '5'
+  F(6): '6'
+  G(7): '7'
+  H(8): '8'
+  I(9): '9'
+  J(10): '10'
+  K(11): '11'
+  L(12): '12'
+  M(13): '13'
+  N(14): '14'
+  O(15): '15'
+  P(16): '16'
+  Q(17): '17'
+  R(18): '18'
+
+--- Row 5 ---
+  A(1): '11'
+  B(2): 'ACEH'
+  C(3): '11.74'
+  D(4): 'LANGSA'
+
+--- Row 6 ---
+  A(1): '11'
+  B(2): 'ACEH'
+  C(3): '11.74'
+  D(4): 'LANGSA'
+
+--- Row 7 ---
+  A(1): '11'
+  B(2): 'ACEH'
+  C(3): '11.74'
+  D(4): 'LANGSA'
+
+--- Row 8 ---
+  A(1): '11'
+  B(2): 'ACEH'
+  C(3): '11.74'
+  D(4): 'LANGSA'
+
+--- Row 9 ---
+  A(1): '11'
+  B(2): 'ACEH'
+  C(3): '11.74'
+  D(4): 'LANGSA'
+
+--- Row 10 ---
+  A(1): '11'
+  B(2): 'ACEH'
+  C(3): '11.74'
+  D(4): 'LANGSA'
+
+--- Row 11 ---
+  A(1): '11'
+  B(2): 'ACEH'
+  C(3): '11.74'
+  D(4): 'LANGSA'
+
